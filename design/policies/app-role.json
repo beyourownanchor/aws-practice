@@ -1,0 +1,26 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "AllowProductImageReadWrite",
+      "Effect": "Allow",
+      "Action": ["s3:GetObject", "s3:PutObject"],
+      "Resource": ["arn:aws:s3:::prod-product-images/*"]
+    },
+    {
+      "Sid": "AllowGetApplicationSecrets",
+      "Effect": "Allow",
+      "Action": ["secretsmanager:GetSecretValue"],
+      "Resource": [
+        "arn:aws:secretsmanager:ap-northeast-1:123456789012:secret:prod-app-db-credentials-AbCdEf",
+        "arn:aws:secretsmanager:ap-northeast-1:123456789012:secret:prod-payment-api-key-GhIjKl"
+      ]
+    },
+    {
+      "Sid": "AllowPublishOrderEvents",
+      "Effect": "Allow",
+      "Action": ["sns:Publish"],
+      "Resource": ["arn:aws:sns:ap-northeast-1:123456789012:OrderTopic"]
+    }
+  ]
+}
