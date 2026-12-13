@@ -1,14 +1,14 @@
 <mxfile host="app.diagrams.net">
   <diagram name="ページ-1" id="e_zGfPbBLs1atSqfRlt6">
-    <mxGraphModel dx="3925" dy="2223" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="5100" dy="3236" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
         <mxCell id="e1ZnaCNWtU47jFrPlmcv-1" parent="1" style="points=[[0,0],[0.25,0],[0.5,0],[0.75,0],[1,0],[1,0.25],[1,0.5],[1,0.75],[1,1],[0.75,1],[0.5,1],[0.25,1],[0,1],[0,0.75],[0,0.5],[0,0.25]];outlineConnect=0;gradientColor=none;html=1;whiteSpace=wrap;fontSize=12;fontStyle=0;container=1;pointerEvents=0;collapsible=0;recursiveResize=0;shape=mxgraph.aws4.group;grIcon=mxgraph.aws4.group_aws_cloud_alt;strokeColor=#232F3E;fillColor=none;verticalAlign=top;align=left;spacingLeft=30;fontColor=#232F3E;dashed=0;" value="AWS Cloud" vertex="1">
-          <mxGeometry height="1099" width="2172" x="-1097" y="-482" as="geometry" />
+          <mxGeometry height="1099" width="2501" x="-1097" y="-482" as="geometry" />
         </mxCell>
         <mxCell id="e1ZnaCNWtU47jFrPlmcv-2" parent="e1ZnaCNWtU47jFrPlmcv-1" style="points=[[0,0],[0.25,0],[0.5,0],[0.75,0],[1,0],[1,0.25],[1,0.5],[1,0.75],[1,1],[0.75,1],[0.5,1],[0.25,1],[0,1],[0,0.75],[0,0.5],[0,0.25]];outlineConnect=0;gradientColor=none;html=1;whiteSpace=wrap;fontSize=12;fontStyle=0;container=1;pointerEvents=0;collapsible=0;recursiveResize=0;shape=mxgraph.aws4.group;grIcon=mxgraph.aws4.group_region;strokeColor=#00A4A6;fillColor=none;verticalAlign=top;align=left;spacingLeft=30;fontColor=#147EBA;dashed=1;" value="東京リージョン(ap-northeast-1)" vertex="1">
-          <mxGeometry height="784" width="2071" x="52" y="122" as="geometry" />
+          <mxGeometry height="784" width="2365" x="52" y="122" as="geometry" />
         </mxCell>
         <mxCell id="e1ZnaCNWtU47jFrPlmcv-4" parent="e1ZnaCNWtU47jFrPlmcv-2" style="points=[[0,0],[0.25,0],[0.5,0],[0.75,0],[1,0],[1,0.25],[1,0.5],[1,0.75],[1,1],[0.75,1],[0.5,1],[0.25,1],[0,1],[0,0.75],[0,0.5],[0,0.25]];outlineConnect=0;gradientColor=none;html=1;whiteSpace=wrap;fontSize=12;fontStyle=0;container=1;pointerEvents=0;collapsible=0;recursiveResize=0;shape=mxgraph.aws4.group;grIcon=mxgraph.aws4.group_vpc2;strokeColor=#8C4FFF;fillColor=none;verticalAlign=top;align=left;spacingLeft=30;fontColor=#AAB7B8;dashed=0;" value="VPC(10.100.0.0/20)" vertex="1">
           <mxGeometry height="645" width="1284" x="48" y="78" as="geometry" />
@@ -380,8 +380,44 @@
         <mxCell id="XVvyOPGmfigcmeONSpmb-55" parent="e1ZnaCNWtU47jFrPlmcv-2" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;align=center;strokeColor=default;strokeWidth=0;verticalAlign=middle;fontFamily=Helvetica;fontSize=13;fontColor=default;fillColor=default;" value="&lt;div&gt;⑪ LambdaのVPC接続（共通）&lt;/div&gt;&lt;div&gt;・接続先：prod-app-a、prod-app-c&lt;/div&gt;&lt;div&gt;・Auroraへの接続：MySQL TLS（3306）&lt;/div&gt;" vertex="1">
           <mxGeometry height="92.5" width="250" x="1819" y="572" as="geometry" />
         </mxCell>
+        <mxCell id="GuEo0ju5lvJQHF_MhvvN-9" edge="1" parent="e1ZnaCNWtU47jFrPlmcv-2" source="GuEo0ju5lvJQHF_MhvvN-2" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;dashed=1;" target="GuEo0ju5lvJQHF_MhvvN-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="GuEo0ju5lvJQHF_MhvvN-15" connectable="0" parent="GuEo0ju5lvJQHF_MhvvN-9" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="⑰" vertex="1">
+          <mxGeometry relative="1" x="-0.219" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GuEo0ju5lvJQHF_MhvvN-2" parent="e1ZnaCNWtU47jFrPlmcv-2" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#E7157B;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.cloudwatch_synthetics;labelPerimeter=1;" value="CloudWatch Synthetics(カナリア×2)" vertex="1">
+          <mxGeometry height="88.9" width="90.05" x="2134.98" y="78" as="geometry" />
+        </mxCell>
+        <mxCell id="GuEo0ju5lvJQHF_MhvvN-1" parent="e1ZnaCNWtU47jFrPlmcv-2" style="sketch=0;points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];outlineConnect=0;fontColor=#232F3E;fillColor=#E7157B;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.cloudwatch_2;labelPerimeter=1;" value="CloudWatch⑯" vertex="1">
+          <mxGeometry height="60" width="60" x="2150" y="317.76" as="geometry" />
+        </mxCell>
+        <mxCell id="GuEo0ju5lvJQHF_MhvvN-3" parent="e1ZnaCNWtU47jFrPlmcv-2" style="sketch=0;points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];outlineConnect=0;fontColor=#232F3E;fillColor=#E7157B;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.sns;labelPerimeter=1;" value="Amazon SNS（Warning）" vertex="1">
+          <mxGeometry height="60" width="60" x="2069" y="458.76" as="geometry" />
+        </mxCell>
+        <mxCell id="GuEo0ju5lvJQHF_MhvvN-4" parent="e1ZnaCNWtU47jFrPlmcv-2" style="sketch=0;points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];outlineConnect=0;fontColor=#232F3E;fillColor=#E7157B;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.sns;labelPerimeter=1;" value="Amazon SNS（Critical）" vertex="1">
+          <mxGeometry height="60" width="60" x="2236" y="458.76" as="geometry" />
+        </mxCell>
+        <mxCell id="GuEo0ju5lvJQHF_MhvvN-11" edge="1" parent="e1ZnaCNWtU47jFrPlmcv-2" source="GuEo0ju5lvJQHF_MhvvN-1" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="GuEo0ju5lvJQHF_MhvvN-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="GuEo0ju5lvJQHF_MhvvN-16" connectable="0" parent="GuEo0ju5lvJQHF_MhvvN-11" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="⑱" vertex="1">
+          <mxGeometry relative="1" x="-0.015" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GuEo0ju5lvJQHF_MhvvN-12" edge="1" parent="e1ZnaCNWtU47jFrPlmcv-2" source="GuEo0ju5lvJQHF_MhvvN-1" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="GuEo0ju5lvJQHF_MhvvN-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="GuEo0ju5lvJQHF_MhvvN-17" connectable="0" parent="GuEo0ju5lvJQHF_MhvvN-12" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="⑱" vertex="1">
+          <mxGeometry relative="1" x="-0.3268" y="3" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
         <mxCell id="e1ZnaCNWtU47jFrPlmcv-7" parent="e1ZnaCNWtU47jFrPlmcv-1" style="points=[[0,0],[0.25,0],[0.5,0],[0.75,0],[1,0],[1,0.25],[1,0.5],[1,0.75],[1,1],[0.75,1],[0.5,1],[0.25,1],[0,1],[0,0.75],[0,0.5],[0,0.25]];outlineConnect=0;gradientColor=none;html=1;whiteSpace=wrap;fontSize=12;fontStyle=0;container=1;pointerEvents=0;collapsible=0;recursiveResize=0;shape=mxgraph.aws4.group;grIcon=mxgraph.aws4.group_region;strokeColor=#00A4A6;fillColor=none;verticalAlign=top;align=left;spacingLeft=30;fontColor=#147EBA;dashed=1;" value="大阪リージョン(ap-northeast-3)" vertex="1">
-          <mxGeometry height="136" width="2066" x="52" y="932" as="geometry" />
+          <mxGeometry height="136" width="2365" x="52" y="932" as="geometry" />
         </mxCell>
         <mxCell id="e1ZnaCNWtU47jFrPlmcv-56" parent="e1ZnaCNWtU47jFrPlmcv-7" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#7AA116;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.archive;labelPerimeter=1;" value="&lt;pre dir=&quot;ltr&quot;&gt;&lt;code&gt;Backup Vault&lt;br/&gt;保持期間：14日間&lt;/code&gt;&lt;/pre&gt;" vertex="1">
           <mxGeometry height="78" width="63" x="1557" y="7" as="geometry" />
@@ -451,11 +487,8 @@
             <mxPoint as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="oSn6x7Nn5WRGr_Y8W4s_-92" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;fontStyle=1;strokeWidth=0;fontSize=20;" value="&lt;div&gt;凡例&lt;/div&gt;&lt;div&gt;① 静的コンテンツ配信（OAC）&lt;/div&gt;&lt;div&gt;② ECサイトへのアクセス※HTTPS（443）&lt;/div&gt;&lt;div&gt;③ 本社からの管理画面アクセス(IGW以降は②と共通)&lt;/div&gt;&lt;div&gt;④ データベースアクセス&lt;/div&gt;&lt;div&gt;⑤ 外部決済API連携&lt;/div&gt;" vertex="1">
-          <mxGeometry height="195" width="492" x="135" y="-688" as="geometry" />
-        </mxCell>
-        <mxCell id="oSn6x7Nn5WRGr_Y8W4s_-93" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=0;fontSize=20;fontStyle=1" value="&lt;div style=&quot;text-align: left;&quot;&gt;⑥ S3 Gateway Endpoint経由のS3アクセス&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;⑦ 注文確定後の非同期処理&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;⑧ 処理失敗時のDLQへの移動&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;⑨ Aurora DBクラスターのバックアップ&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;⑩ クロスリージョンコピー（12時間ごと）&lt;/div&gt;" vertex="1">
-          <mxGeometry height="195" width="427" x="631" y="-684" as="geometry" />
+        <mxCell id="oSn6x7Nn5WRGr_Y8W4s_-92" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;fontStyle=1;strokeWidth=0;fontSize=20;" value="&lt;div&gt;凡例&lt;/div&gt;&lt;div&gt;① 静的コンテンツ配信（OAC）&lt;/div&gt;&lt;div&gt;② ECサイトへのアクセス※HTTPS（443）&lt;/div&gt;&lt;div&gt;③ 本社からの管理画面アクセス(IGW以降は②と共通)&lt;/div&gt;&lt;div&gt;④ データベースアクセス&lt;/div&gt;&lt;div&gt;⑤ 外部決済API連携&lt;/div&gt;&lt;div&gt;&lt;div&gt;⑥ S3 Gateway Endpoint経由のS3アクセス&lt;/div&gt;&lt;div&gt;⑦ 注文確定後の非同期処理&lt;/div&gt;&lt;div&gt;⑧ 処理失敗時のDLQへの移動&lt;/div&gt;&lt;div&gt;⑨ Aurora DBクラスターのバックアップ&lt;/div&gt;&lt;div&gt;⑩ クロスリージョンコピー（12時間ごと）&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="295" width="492" x="126" y="-777.5" as="geometry" />
         </mxCell>
         <mxCell id="XVvyOPGmfigcmeONSpmb-16" parent="1" style="sketch=0;points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];outlineConnect=0;fontColor=#232F3E;fillColor=#7AA116;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.s3;labelPerimeter=1;" value="S3（監査ログ）" vertex="1">
           <mxGeometry height="78" width="78" x="773" y="-298" as="geometry" />
@@ -468,8 +501,8 @@
             <mxPoint as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="XVvyOPGmfigcmeONSpmb-23" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=0;fontSize=20;fontStyle=1" value="&lt;div style=&quot;text-align: left;&quot;&gt;&lt;pre dir=&quot;ltr&quot;&gt;&lt;code&gt;⑪ LambdaのVPC接続及びDBアクセス&lt;br/&gt;⑫ 注文確認メールの送信&lt;br/&gt;⑬ 認証情報の取得・ローテーション&lt;br/&gt;⑭ Session Managerによる管理アクセス&lt;br/&gt;⑮ CloudTrailの監査ログ保存&lt;br/&gt;&lt;br/&gt;点線：論理的な接続・関連付け&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="195" width="427" x="1058" y="-684" as="geometry" />
+        <mxCell id="XVvyOPGmfigcmeONSpmb-23" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=0;fontSize=20;fontStyle=1" value="&lt;div style=&quot;text-align: left;&quot;&gt;&lt;pre dir=&quot;ltr&quot;&gt;&lt;code&gt;⑪ LambdaのVPC接続及びDBアクセス&lt;br&gt;⑫ 注文確認メールの送信&lt;br&gt;⑬ 認証情報の取得・ローテーション&lt;br&gt;⑭ Session Managerによる管理アクセス&lt;br&gt;⑮ CloudTrailの監査ログ保存&lt;br&gt;⑯ メトリクス監視&lt;pre dir=&quot;ltr&quot; style=&quot;font-size: 18px;&quot;&gt;・監視対象：ALB、ASG、Aurora、SQS（DLQ）&lt;br&gt;・CloudWatch Metrics / Alarms&lt;br&gt;&lt;br&gt;⑰ 外形監視&lt;br&gt;・CloudWatch Synthetics&lt;br&gt;・トップページ、注文API&lt;br&gt;・実行間隔：1分&lt;br&gt;&lt;pre dir=&quot;ltr&quot;&gt;&lt;code&gt;⑱ 障害通知&lt;br&gt;・Critical：24時間即時対応&lt;br&gt;・Warning：日中帯対応&lt;br&gt;・重要度別のSNSトピックを使用&lt;/code&gt;&lt;/pre&gt;&lt;/pre&gt;&lt;br&gt;点線：論理的な接続・関連付け&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="509.5" width="427" x="618" y="-991.5" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
