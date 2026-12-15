@@ -13,8 +13,8 @@ provider "aws" {
 
   default_tags {
     tags = {
-        Project = var.project
-        Env = var.env
+      Project = var.project
+      Env     = var.env
     }
   }
 }
