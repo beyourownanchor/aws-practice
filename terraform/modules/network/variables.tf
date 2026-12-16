@@ -22,3 +22,9 @@ variable "subnet_map_list" {
   }))
 
 }
+
+variable "eip_name" {
+  description = "EIPの識別名"
+  type        = set(string)
+
+}

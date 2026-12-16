@@ -11,4 +11,4 @@ subnet_map_list = [
     { "name" = "prod-app-c", "cidr" ="10.100.4.0/24", "az" = " ap-northeast-1c"},
     { "name" = "prod-db-c", "cidr" = "10.100.5.0/27", "az" = "ap-northeast-1c"},
   ]
-  
+  eip_name = ["a", "c"]
