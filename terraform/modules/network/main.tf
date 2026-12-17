@@ -105,3 +105,39 @@ resource "aws_route_table" "db_rt_prod" {
   }
 
 }
+
+# Route Tableの関連付け(パブリック)
+resource "aws_route_table_association" "public_rta" {
+  for_each       = var.eip_name
+  subnet_id      = aws_subnet.prod_subnet["${var.env}-public-${each.value}"].id
+  route_table_id = aws_route_table.public_rt_prod.id
+
+}
+
+# Route Tableの関連付け（App）
+resource "aws_route_table_association" "app_rta" {
+  for_each       = var.eip_name
+  subnet_id      = aws_subnet.prod_subnet["${var.env}-app-${each.value}"].id
+  route_table_id = aws_route_table.app_rt_prod[each.value].id
+
+}
+
+# Route Tableの関連付け（DB）
+resource "aws_route_table_association" "db_rta" {
+  for_each       = var.eip_name
+  subnet_id      = aws_subnet.prod_subnet["${var.env}-db-${each.value}"].id
+  route_table_id = aws_route_table.db_rt_prod.id
+
+}
+
+# VPC Endpoint S3 Gateway Type
+resource "aws_vpc_endpoint" "vpc_ep_s3_gw_prod" {
+  vpc_id            = aws_vpc.prod_vpc.id
+  service_name      = "com.amazonaws.${var.aws_region}.s3"
+  vpc_endpoint_type = "Gateway"
+  route_table_ids   = [for rt in aws_route_table.app_rt_prod : rt.id]
+
+  tags = {
+    Name = "vpc-ep-s3-gwt-${var.env}"
+  }
+}

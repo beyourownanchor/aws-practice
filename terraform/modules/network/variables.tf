@@ -28,3 +28,8 @@ variable "eip_name" {
   type        = set(string)
 
 }
+
+variable "aws_region" {
+  description = "AWSリージョン"
+  type        = string
+}
