@@ -41,7 +41,7 @@ resource "aws_internet_gateway" "prod_igw" {
 
 # EIP
 resource "aws_eip" "prod_eip" {
-  for_each = var.eip_name
+  for_each = var.az_suffixes
   domain   = "vpc"
 
   tags = {
@@ -52,7 +52,7 @@ resource "aws_eip" "prod_eip" {
 
 # NAT Gateway
 resource "aws_nat_gateway" "prod_nat" {
-  for_each          = var.eip_name
+  for_each          = var.az_suffixes
   allocation_id     = aws_eip.prod_eip[each.value].id
   subnet_id         = aws_subnet.prod_subnet["${var.env}-public-${each.value}"].id
   connectivity_type = "public"
@@ -82,7 +82,7 @@ resource "aws_route_table" "public_rt_prod" {
 
 # App Route Table
 resource "aws_route_table" "app_rt_prod" {
-  for_each = var.eip_name
+  for_each = var.az_suffixes
   vpc_id   = aws_vpc.prod_vpc.id
 
   route {
@@ -108,7 +108,7 @@ resource "aws_route_table" "db_rt_prod" {
 
 # Route Tableの関連付け(パブリック)
 resource "aws_route_table_association" "public_rta" {
-  for_each       = var.eip_name
+  for_each       = var.az_suffixes
   subnet_id      = aws_subnet.prod_subnet["${var.env}-public-${each.value}"].id
   route_table_id = aws_route_table.public_rt_prod.id
 
@@ -116,7 +116,7 @@ resource "aws_route_table_association" "public_rta" {
 
 # Route Tableの関連付け（App）
 resource "aws_route_table_association" "app_rta" {
-  for_each       = var.eip_name
+  for_each       = var.az_suffixes
   subnet_id      = aws_subnet.prod_subnet["${var.env}-app-${each.value}"].id
   route_table_id = aws_route_table.app_rt_prod[each.value].id
 
@@ -124,7 +124,7 @@ resource "aws_route_table_association" "app_rta" {
 
 # Route Tableの関連付け（DB）
 resource "aws_route_table_association" "db_rta" {
-  for_each       = var.eip_name
+  for_each       = var.az_suffixes
   subnet_id      = aws_subnet.prod_subnet["${var.env}-db-${each.value}"].id
   route_table_id = aws_route_table.db_rt_prod.id
 

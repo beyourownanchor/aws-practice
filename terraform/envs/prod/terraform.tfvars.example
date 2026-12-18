@@ -11,4 +11,97 @@ subnet_map_list = [
     { "name" = "prod-app-c", "cidr" ="10.100.4.0/24", "az" = " ap-northeast-1c"},
     { "name" = "prod-db-c", "cidr" = "10.100.5.0/27", "az" = "ap-northeast-1c"},
   ]
-  eip_name = ["a", "c"]
+az_suffixes = ["a", "c"]
+sg_names = ["sg-alb", "sg-app", "sg-db", "sg-lambda-mail", "sg-lambda-sales", "sg-lambda-rotation"]
+sg_ingress_rule_for_alb = {
+  https = {
+    from_port = 443
+    to_port = 443
+    ip_protocol = "tcp"
+    cidr_ipv4 = "0.0.0.0/0"
+  }
+
+  http = {
+    from_port = 80
+    to_port = 80
+    ip_protocol = "tcp"
+    cidr_ipv4 = "0.0.0.0/0"
+  }
+}
+
+sg_to_sg_rules = {
+  alb_to_app = {
+    from_port = 443
+    to_port = 443
+    ip_protocol = "tcp"
+    source_sg_name = "sg-alb"
+    destination_sg_name = "sg-app"
+  }
+
+  app_to_db = {
+    from_port = 3306
+    to_port = 3306
+    ip_protocol = "tcp"
+    source_sg_name = "sg-app"
+    destination_sg_name = "sg-db"
+  }
+
+  mail_to_db = {
+    from_port = 3306
+    to_port = 3306
+    ip_protocol = "tcp"
+    source_sg_name = "sg-lambda-mail"
+    destination_sg_name = "sg-db"
+  }
+
+  sales_to_db = {
+    from_port = 3306
+    to_port = 3306
+    ip_protocol = "tcp"
+    source_sg_name = "sg-lambda-sales"
+    destination_sg_name = "sg-db"
+  }
+
+  rotation_to_db = {
+    from_port = 3306
+    to_port = 3306
+    ip_protocol = "tcp"
+    source_sg_name = "sg-lambda-rotation"
+    destination_sg_name = "sg-db"
+  }
+
+}
+
+sg_egress_rule_for_cidr = {
+  app_to_external = {
+    from_port = 443
+    to_port = 443
+    ip_protocol = "tcp"
+    source_sg_name = "sg-app"
+    cidr_ipv4 = "0.0.0.0/0"
+  }
+
+  mail_to_external = {
+    from_port = 443
+    to_port = 443
+    ip_protocol = "tcp"
+    source_sg_name = "sg-lambda-mail"
+    cidr_ipv4 = "0.0.0.0/0"
+  }
+
+  sales_to_external = {
+    from_port = 443
+    to_port = 443
+    ip_protocol = "tcp"
+    source_sg_name = "sg-lambda-sales"
+    cidr_ipv4 = "0.0.0.0/0"
+  }
+
+  rotation_to_external = {
+    from_port = 443
+    to_port = 443
+    ip_protocol = "tcp"
+    source_sg_name = "sg-lambda-rotation"
+    cidr_ipv4 = "0.0.0.0/0"
+  }
+}

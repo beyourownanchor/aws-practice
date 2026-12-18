@@ -23,8 +23,8 @@ variable "subnet_map_list" {
 
 }
 
-variable "eip_name" {
-  description = "EIPの識別名"
+variable "az_suffixes" {
+  description = "AZの識別名"
   type        = set(string)
 
 }
