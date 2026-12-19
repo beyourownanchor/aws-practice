@@ -33,6 +33,13 @@ variable "subnet_map_list" {
 
 }
 
+variable "az_suffixes" {
+  description = "AZの識別名"
+  type        = set(string)
+
+}
+
+
 variable "sg_names" {
   description = "SGの名前一覧"
   type        = set(string)
