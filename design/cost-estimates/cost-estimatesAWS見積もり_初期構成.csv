@@ -1,0 +1,39 @@
+﻿見積りの要約
+前払いコスト,1 月あたりのコスト,Total 12 months cost,通貨
+0,1973.9799999999998,23687.76,USD
+,,* 前払いコストを含む
+
+
+詳細な見積り
+グループ階層,リージョン,説明,サービス,前払い,毎月,First 12 months total,通貨,ステータス,設定の概要
+My Estimate,アジアパシフィック (東京),,Amazon EC2 ,0,195.852,2350.22,USD,,"テナンシー (共有インスタンス), オペレーティングシステム (Linux), ワークロード (Consistent, インスタンス数: 2), 高度な EC2 インスタンス (m7i.large), Pricing strategy (On-Demand Utilization: 100 %Utilized/Month), モニタリングを有効にする (無効), EBS ストレージ量 (30 GB), DT インバウンド: Not selected (0 TB/月), DT アウトバウンド: Not selected (0 TB/月), DT リージョン内: (0 TB/月)"
+My Estimate,アジアパシフィック (東京),,AWS Lambda,0,0,0.00,USD,,"アーキテクチャ (x86), アーキテクチャ (x86), 呼び出しモード (バッファ済み), 割り当てられたエフェメラルストレージの量 (512 MB), リクエストの数 (91250 /月)"
+My Estimate,アジアパシフィック (東京),,Amazon Aurora MySQL-Compatible,0,911.9,10942.80,USD,,"Aurora MySQL クラスター設定オプション (Aurora Standard), 価格モデル (OnDemand), オーロラ MySQL サーバーレスバージョン (ServerlessV2), データベースエンジン (Aurora MySQL), Aurora 容量単位 (ACU) の数 (8), 期間 (1yr), 購入オプション (No Upfront), ストレージ量 (80 GB), 追加のバックアップストレージ (0 GB)"
+My Estimate,アジアパシフィック (東京),,Public IPv4 Address,0,14.6,175.20,USD,,"使用中のパブリック IPv4 アドレスの数 (4), アイドル状態のパブリック IPv4 アドレスの数 (0)"
+My Estimate,アジアパシフィック (東京),,Data Transfer,0,114.384,1372.61,USD,,"DT インバウンド: Internet (0 TB/月), DT アウトバウンド: Internet (986 GB/月), DT リージョン内: (99 GB/月)"
+My Estimate,アジアパシフィック (東京),,Network Address Translation (NAT) Gateway,0,183.52,2202.24,USD,,"リージョン別 NAT ゲートウェイ数 (1), リージョン別 NAT ゲートウェイがアクティブなアベイラビリティーゾーン数 (2), NAT ゲートウェイの数 (2)"
+My Estimate,アジアパシフィック (東京),,Application Load Balancer,0,26.5,318.00,USD,,Application Load Balancer の数 (1)
+My Estimate,アジアパシフィック (東京),商品画像用,S3 Standard,0,6.11,73.32,USD,,"S3 Standard ストレージ (200 GB あたり 月), S3 Standard に対する PUT、COPY、POST、LIST リクエスト (4000), S3 Standard からの GET、SELECT、および他のすべてのリクエスト (2956500)"
+My Estimate,アジアパシフィック (東京),監査ログ用,S3 Standard,0,3.09,37.08,USD,,"S3 Standard ストレージ (120 GB あたり 月), S3 Standard に対する PUT、COPY、POST、LIST リクエスト (20000), S3 Standard からの GET、SELECT、および他のすべてのリクエスト (1000)"
+My Estimate,アジアパシフィック (東京),,Amazon CloudFront,0,243.79,2925.48,USD,,"インターネットへのデータ転送 (送信) (1932.5 GB あたり 月), リクエストの数 (HTTPS) (19565000 /月)"
+My Estimate,アジアパシフィック (東京),,Amazon Simple Queue Service (SQS),0,0.14,1.68,USD,,"DT インバウンド: Not selected (0 TB/月), DT アウトバウンド: Internet (0 GB/月), 標準キューリクエスト (0.35 100 万/月)"
+My Estimate,アジアパシフィック (東京),,Standard topics,0,0,0.00,USD,,"DT インバウンド: Not selected (0 TB/月), DT アウトバウンド: Not selected (0 TB/月), リクエスト (45735 /月), SQS 通知 (91250 /月), EMAIL/EMAIL-JSON 通知 (220 /月)"
+My Estimate,アジアパシフィック (東京),,Amazon Simple Email Service (SES),0,4.5625,54.75,USD,,E メールメッセージが送信されました (45625 /月)
+My Estimate,アジアパシフィック (東京),,AWS Web Application Firewall (WAF),0,22.83,273.96,USD,,"使用されたウェブアクセスコントロールリスト (ウェブ ACL) の数 (1 /月), ウェブ ACL ごとに追加するルールの数 (2 /月), ウェブ ACL ごとのルールグループの数 ( /月), 各ルールグループ内のルールの数 ( /月), ウェブ ACL ごとのマネージドルールグループの数 (4 /月)"
+My Estimate,アジアパシフィック (東京),,AWS Secrets Manager,0,2.5,30.00,USD,,"シークレットの数 (5), 各シークレットの平均時間 (30 日数), API 呼び出しの数 (100000 /月)"
+My Estimate,アジアパシフィック (東京),,AWS CloudTrail,0,0,0.00,USD,,"管理イベントの単位 (百万), 管理イベントの証跡 (1), 読み込み管理の証跡 (1), データイベントの単位 (百万), S3 証跡 (1), Lambda 証跡 (0), ネットワークアクティビティイベントユニット (百万), ネットワークアクティビティイベント証跡 (1), Insights イベントの単位 (百万), Insights イベントが有効になっている証跡やイベントデータストアの数 (1), 管理イベントの数 (0.05 /月), 読み込み管理イベント (0.15 /月), ネットワークアクティビティイベントの数 (0.0004 /月), S3 オペレーション (0.004 /月), Lambda データイベント (0.00 /月)"
+My Estimate,アジアパシフィック (東京),東京リージョン,Amazon GuardDuty,0,24.3,291.60,USD,,"EC2 VPC フローログ分析 (10 GB あたり 月), EC2 DNS クエリログ分析 (1 GB あたり 月), EBS ボリュームデータスキャン分析 (60 GB あたり 月), Lambda VPC フローログ分析 (1 GB あたり 月), AWS CloudTrail 管理イベント分析 (200000 /月), Aurora Serverless v2 インスタンス ACU (8 /月)"
+My Estimate,アジアパシフィック (大阪),大阪リージョン,Amazon GuardDuty,0,0.01,0.12,USD,,AWS CloudTrail 管理イベント分析 (1000 /月)
+My Estimate,アジアパシフィック (東京),,Amazon CloudWatch,0,187.45375,2249.45,USD,,"モバイル OTEL イベントおよびスパンまたは訪問あたりのスパンの数 (70), モバイルサンプリングレート (1), メトリクスの数 (詳細メトリクスとカスタムメトリクスを含む) (0), GetMetricData: リクエストされたメトリクスの数 (0), GetMetricWidgetImage: リクエストされたメトリクスの数 (0), その他の API リクエストの数 (0), Database Insights によってモニタリングされている vCPU の数 (0 1時間), Database Insights によってモニタリングされている Aurora キャパシティユニット (ACU) の数 (0 1時間), Database Insights によってモニタリングされている Aurora キャパシティユニット (ACU) の数 (0 1時間), 標準ログ: 取り込まれたデータ (25 GB), スキャンされた予想ログデータ (50 GB), ダッシュボードの数 (1), 標準解像度アラームメトリクスの数 (17), Canary の実行回数 (87600)"
+My Estimate,アジアパシフィック (東京),,Aurora Backup,0,0.15,1.80,USD,,"プライマリデータの推定される毎年の増加率 (%) (0.3), プライマリデータの推定される日単位の変化率 (%) (0.005), バックアップされるプライマリデータの量 (80 GB), 継続的なバックアップウォームリテンション期間 (14 日数), 時間単位のバックアップウォームリテンション期間 (0 日数), 日単位のバックアップウォームリテンション期間 (14 日数), 週単位のバックアップウォームリテンション期間 (0 週間), 月単位のバックアップウォームリテンション期間 (0 月)"
+My Estimate,アジアパシフィック (大阪),,Aurora Backup,0,29.06,348.72,USD,,"プライマリデータの推定される毎年の増加率 (%) (0.3), プライマリデータの推定される日単位の変化率 (%) (0.005), バックアップされるプライマリデータの量 (80 GB), 継続的なバックアップウォームリテンション期間 (0 日数), 時間単位のバックアップウォームリテンション期間 (0 日数), 日単位のバックアップウォームリテンション期間 (14 日数), 週単位のバックアップウォームリテンション期間 (0 週間), 月単位のバックアップウォームリテンション期間 (0 月)"
+My Estimate,アジアパシフィック (東京),ローテーション用,AWS Lambda,0,0,0.00,USD,,"アーキテクチャ (x86), アーキテクチャ (x86), 呼び出しモード (バッファ済み), 割り当てられたエフェメラルストレージの量 (512 MB), リクエストの数 (12 /月)"
+My Estimate,アジアパシフィック (東京),Synthetics用,AWS Lambda,0,0.63,7.56,USD,,"アーキテクチャ (x86), アーキテクチャ (x86), 呼び出しモード (バッファ済み), 割り当てられたエフェメラルストレージの量 (512 MB), リクエストの数 (87600 /月)"
+My Estimate,アジアパシフィック (東京),S3（Synthetics用）,S3 Standard,0,2.28,27.36,USD,,"S3 Standard ストレージ (8.76 GB あたり 月), S3 Standard に対する PUT、COPY、POST、LIST リクエスト (438000), S3 Standard からの GET、SELECT、および他のすべてのリクエスト (1000)"
+My Estimate,アジアパシフィック (東京),S3（Synthetics用）,Data Transfer,0,0,0.00,USD,,"DT インバウンド: Not selected (0 TB/月), DT アウトバウンド: Not selected (0 TB/月)"
+My Estimate,アジアパシフィック (東京),,AWS Key Management Service,0,0.33,3.96,USD,,"カスタマー管理型のカスタマーマスターキー (CMK) の数 (0), 対称リクエストの数 (110000)"
+
+
+
+承認
+* AWS 料金見積りツールでは、AWS の料金見積もりのみが提示され、適用される可能性がある税金は含まれていません。実際の料金は、AWS のサービスの実際の使用状況など、さまざまな要因によって異なります。
